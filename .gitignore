@@ -1,0 +1,15 @@
+# SQL Server database files and backups
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+
+# SSMS / Visual Studio
+.vs/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
